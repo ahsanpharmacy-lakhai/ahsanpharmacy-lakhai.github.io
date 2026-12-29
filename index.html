@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2250%22%20fill%3D%22%23fff%22/%3E%3Cg%20transform%3D%22rotate%28-35%2050%2058%29%22%3E%3Crect%20x%3D%2217%22%20y%3D%2245%22%20width%3D%2266%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%230b4fb3%22/%3E%3Cpath%20d%3D%22M50%2045h19a14%2014%200%200%201%200%2028H50z%22%20fill%3D%22%234a90e2%22/%3E%3Cpath%20d%3D%22M27%2053h14%22%20stroke%3D%22%23fff%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3Cpath%20d%3D%22M52%2038C50%2022%2062%2013%2078%2014C78%2030%2068%2040%2052%2038Z%22%20fill%3D%22%232e9e4f%22/%3E%3Cpath%20d%3D%22M50%2039C38%2040%2028%2033%2027%2022C40%2020%2050%2026%2050%2039Z%22%20fill%3D%22%236cc04a%22/%3E%3C/svg%3E">
+<title>এহসান ফার্মেসী, বুল্লা সড়ক বাজার, লাখাই</title>
+<meta name="claude:search" content="Bangla one-page website for a pharmacy showing its services, opening hours, address and phone. Visitors can tap to call. Green and white signboard style.">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--blue:#0b4fb3;--blue2:#2563eb;--deep:#062f6e;--soft:#eef4ff;--line:#d3e1f7;--ink:#14213d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.7 "Hind Siliguri","Noto Sans Bengali",sans-serif}
+.wrap{max-width:680px;margin:auto;padding:0 16px}
+header{background:linear-gradient(160deg,var(--blue),var(--deep));color:#fff;text-align:center;padding:28px 16px 64px;border-radius:0 0 36px 36px}
+.logo{width:132px;background:#fff;border-radius:50%;padding:12px;aspect-ratio:1;object-fit:contain}
+h1{margin:8px 0 0;font-size:clamp(2rem,9vw,3.2rem);line-height:1.35}
+header p{margin:2px 0}
+#st{display:inline-block;margin-top:12px;background:#fff;color:var(--deep);padding:4px 16px;border-radius:99px;font-weight:700}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:-36px}
+.quick a{background:#fff;border:1px solid var(--line);box-shadow:0 6px 18px #062f6e22;border-radius:16px;padding:10px 2px;text-align:center;text-decoration:none;color:var(--blue);font-weight:700;font-size:.9rem}
+.quick span{display:block;font-size:1.6rem}
+h2{color:var(--blue);font-size:1.35rem;margin:32px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.card{background:var(--soft);border-radius:16px;padding:14px}
+.card b{display:block;color:var(--blue)}
+.box,details{border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:10px}
+summary{cursor:pointer;color:var(--blue);font-weight:700}
+ul{padding-left:20px}
+label{display:block;margin:10px 0}
+input,textarea{display:block;width:100%;font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:10px;color:var(--ink);background:#fff}
+.btn{display:block;width:100%;text-align:center;background:var(--blue);color:#fff;border:0;border-radius:12px;padding:11px;font:700 1rem/1.6 inherit;font-family:inherit;text-decoration:none;cursor:pointer;margin-top:10px}
+a.num{color:var(--blue);font-weight:700}
+#err{color:#b3261e}
+footer{background:var(--deep);color:#fff;text-align:center;padding:24px 16px;margin-top:36px}
+footer a{color:#fff}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #f5a400;outline-offset:2px}
+.brand{display:inline-flex;align-items:center;gap:12px;text-align:left}
+.brand svg{width:84px;height:84px;flex:none}
+.brand b{display:block;font:700 2.4rem/1.1 system-ui,sans-serif}
+.brand small{display:block;font:700 1.05rem/1.6 system-ui,sans-serif;letter-spacing:.2em}
+body{background:linear-gradient(180deg,#fff,#f1f6ff);padding-bottom:80px}
+header{background:radial-gradient(circle at 15% 10%,var(--blue2) 0,transparent 45%),radial-gradient(circle at 90% 80%,var(--blue2) 0,transparent 50%),linear-gradient(160deg,var(--blue),var(--deep));border-bottom:4px solid #e8b84a}
+.brand{background:#fff;color:var(--blue);padding:12px 22px;border-radius:99px;box-shadow:0 0 0 4px #e8b84a,0 12px 30px #0006}
+.quick a,.card,.box,details{box-shadow:0 8px 22px color-mix(in srgb,var(--blue) 18%,transparent);transition:transform .2s}
+.quick a:active,.card:hover,.quick a:hover{transform:translateY(-3px)}
+.card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--blue)}
+.box,details{background:#fff}
+h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--blue),#e8b84a)}
+.btn{background:linear-gradient(90deg,var(--blue),var(--blue2));box-shadow:0 6px 16px color-mix(in srgb,var(--blue) 18%,transparent)}
+.bar{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));background:#fffffff2;border-top:1px solid var(--line)}
+.bar .btn{margin:0}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+#lang{position:fixed;z-index:9;top:calc(10px + env(safe-area-inset-top,0px));right:10px;border:2px solid #e8b84a;background:#fff;color:var(--blue);border-radius:99px;padding:4px 14px;font:700 .95rem/1.6 inherit;font-family:inherit;cursor:pointer}
+header{padding-top:64px;position:relative;overflow:hidden}
+.quick{position:relative;z-index:2}
+h1{background:linear-gradient(90deg,#fff,#ffe3a0,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+header::after{content:"✦  ✚  ✦";display:block;color:#e8b84a;letter-spacing:.5em;margin-top:10px}
+.card,.box,details{border-radius:20px}
+.card{background:linear-gradient(150deg,#fff,#eaf2ff)}
+.quick a span{width:44px;height:44px;line-height:44px;margin:0 auto 4px;border-radius:50%;background:linear-gradient(135deg,#eaf2ff,#ffefc7)}
+.btn{border:1px solid #e8b84a}
+footer{border-top:4px solid #e8b84a}
+h2{letter-spacing:.01em;padding-top:4px}
+summary{padding:2px 0;font-size:1.05rem}
+details[open]{border-color:#e8b84a;background:linear-gradient(180deg,#fff,#f7faff)}
+details .box{border-left:4px solid var(--blue);margin-top:12px}
+.box b{color:var(--blue)}
+#th{display:flex;justify-content:center;gap:10px;margin-top:8px}
+#th button{width:30px;height:30px;border-radius:50%;border:2px solid #fff;cursor:pointer;padding:0}
+.hos{background:#fff;border:1px solid var(--line);border-left:5px solid var(--blue);border-radius:16px;padding:12px}
+.fb{display:inline-block;margin-top:6px;background:#1877f2;color:#fff;border-radius:99px;padding:2px 14px;text-decoration:none;font-weight:700}
+body{background:radial-gradient(circle at 0 30%,color-mix(in srgb,var(--blue) 10%,transparent),transparent 40%),radial-gradient(circle at 100% 70%,#e8b84a22,transparent 40%),#fff;background-attachment:fixed}
+header{border-radius:0 0 50% 50%/0 0 48px 48px}
+.brand{animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-6px)}}
+h2{display:table;background:#fff;border:1px solid var(--line);border-radius:99px;padding:4px 20px;box-shadow:0 6px 16px color-mix(in srgb,var(--blue) 14%,transparent);margin-inline:auto}
+h2::after{margin:0 auto}
+.grid .card{border-radius:28px 8px 28px 8px;text-align:center}
+.btn{border-radius:99px}
+.rv{opacity:0;transform:translateY(18px)}
+.wrap>*{transition:opacity .5s,transform .5s}
+@media(prefers-reduced-motion:reduce){.brand{animation:none}}
+#today{display:flex;gap:16px;align-items:center;margin-top:18px;padding:18px;border-radius:26px;color:#fff;background:linear-gradient(135deg,var(--blue),var(--deep));border:2px solid #e8b84a;box-shadow:0 14px 30px color-mix(in srgb,var(--blue) 30%,transparent)}
+.cal{background:#fff;color:var(--deep);border-radius:18px;min-width:96px;text-align:center;overflow:hidden}
+.cal span{display:block;background:#e8b84a;font-weight:700;padding:2px 6px}
+.cal b{display:block;font-size:2.8rem;line-height:1.5}
+#today h3{margin:0;font-size:1.35rem;color:#ffe3a0}
+#today strong{font-size:1.5rem}
+header{padding-bottom:76px;box-shadow:0 12px 34px color-mix(in srgb,var(--deep) 35%,transparent)}
+.quick{gap:10px}
+.quick a{border-radius:22px;border-bottom:4px solid #e8b84a}
+.grid{grid-template-columns:repeat(2,1fr)}
+.grid .card{border-top:0;border-bottom:4px solid var(--blue);padding:18px 10px}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#fff"/><g transform="rotate(-35 50 58)"><rect x="17" y="45" width="66" height="28" rx="14" fill="#0b4fb3"/><path d="M50 45h19a14 14 0 0 1 0 28H50z" fill="#4a90e2"/><path d="M27 53h14" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g><path d="M52 38C50 22 62 13 78 14C78 30 68 40 52 38Z" fill="#2e9e4f"/><path d="M50 39C38 40 28 33 27 22C40 20 50 26 50 39Z" fill="#6cc04a"/></svg><div lang="en"><b>Ahsan</b><small>PHARMACY</small></div></div>
+<h1>এহসান ফার্মেসী</h1>
+<p><strong>স্বত্বাধিকারী: মো. রুহুল এহসান</strong></p>
+<p>বুল্লা সড়ক বাজার, লাখাই, হবিগঞ্জ</p>
+<div id="st">প্রতিদিন সকাল ৯টা – রাত ১০টা</div>
+<div id="th" role="group" aria-label="Theme"></div>
+<script>
+(function(){
+var C=[['#0b4fb3','#2563eb','#062f6e','Blue'],['#0a7a4b','#16a367','#054a2d','Green'],['#9b1c3b','#c2335a','#5a0d20','Maroon'],['#6428b4','#8b4be0','#3a1470','Purple'],['#0b7285','#1098ad','#064550','Teal']];
+function set(i){var c=C[i]||C[0],r=document.documentElement.style;r.setProperty('--blue',c[0]);r.setProperty('--blue2',c[1]);r.setProperty('--deep',c[2]);r.setProperty('--sign',c[0]);try{localStorage.setItem('theme',i)}catch(_){}}
+C.forEach(function(c,i){var b=document.createElement('button');b.type='button';b.style.background=c[0];b.setAttribute('aria-label',c[3]);b.onclick=function(){set(i)};document.getElementById('th').appendChild(b)});
+try{set(+localStorage.getItem('theme')||0)}catch(_){}
+})();
+</script>
+</header>
+<main class="wrap">
+<nav class="quick">
+<a href="tel:+8801743426765"><span>📞</span>ফোন</a>
+<a href="https://wa.me/8801735149393" target="_blank" rel="noopener"><span>💬</span>হোয়াটসঅ্যাপ</a>
+<a href="#order"><span>🛒</span>অর্ডার</a>
+<a href="https://maps.app.goo.gl/qjmfvxMEkwXECdFW6" target="_blank" rel="noopener"><span>📍</span>ম্যাপ</a>
+</nav>
+<section id="today" aria-live="polite">
+<div class="cal"><span id="tm"></span><b id="td"></b></div>
+<div><small id="tg"></small><h3 id="tt"></h3><strong id="tw"></strong><div id="tf"></div></div>
+</section>
+<h2>আমাদের সেবা</h2>
+<div class="grid">
+<div class="card"><b>💊 খুচরা ঔষধ</b>প্রতিদিনের প্রয়োজনীয় ঔষধ</div>
+<div class="card"><b>📦 পাইকারি ঔষধ</b>বেশি পরিমাণে অর্ডার নেওয়া হয়</div>
+<div class="card"><b>🩺 স্বাস্থ্য পরীক্ষা</b>ডায়াবেটিস, প্রেসার ইত্যাদি</div>
+<div class="card"><b>🚚 ফ্রি হোম ডেলিভারি</b>২০০০ টাকার বেশি অর্ডারে</div>
+</div>
+<h2 id="order">অনলাইন অর্ডার</h2>
+<details><summary>ওয়েবসাইটে অর্ডার</summary>
+<label>আপনার নাম<input id="n" autocomplete="name"></label>
+<label>মোবাইল নম্বর<input id="m" type="tel" autocomplete="tel"></label>
+<label>ঠিকানা<input id="a"></label>
+<label>ঔষধের নাম ও পরিমাণ<textarea id="o" rows="4"></textarea></label>
+<p id="err" role="alert"></p>
+<a class="btn" id="sms" href="sms:+8801743426765">অর্ডার SMS-এ পাঠান</a>
+<p>মেসেজ অ্যাপে Send চাপলে তবেই অর্ডার যাবে।</p>
+</details>
+<a class="btn" href="https://wa.me/8801735149393" target="_blank" rel="noopener">হোয়াটসঅ্যাপে অর্ডার / প্রেসক্রিপশনের ছবি পাঠান</a>
+<p>প্রেসক্রিপশনের ঔষধের জন্য প্রেসক্রিপশন দেখাতে হবে।</p>
+<h2>ঔষধের দাম জানুন</h2>
+<div class="box">
+<label>ঔষধের নাম (ইংরেজিতে)<input id="med" placeholder="যেমন: Napa 500"></label>
+<a class="btn" id="gp" href="https://www.google.com/search?q=medicine+price+in+Bangladesh" target="_blank" rel="noopener">🔎 গুগলে দাম দেখুন</a>
+<a class="btn" href="https://medex.com.bd" target="_blank" rel="noopener">MedEx</a>
+<a class="btn" href="https://www.arogga.com" target="_blank" rel="noopener">আরোগ্য (Arogga)</a>
+<a class="btn" href="https://medeasy.health" target="_blank" rel="noopener">MedEasy</a>
+<p>অনলাইনের দাম বদলাতে পারে এবং দোকানের দামের সাথে না-ও মিলতে পারে।</p>
+</div>
+<h2>আরও সুবিধা</h2>
+<a class="btn" href="https://wa.me/8801735149393?text=%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A7%8D%E0%A6%AF%20%E0%A6%AA%E0%A6%B0%E0%A7%80%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%20%28%E0%A6%A1%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%9F%E0%A6%BF%E0%A6%B8/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B8%E0%A6%BE%E0%A6%B0%29%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">🩺 স্বাস্থ্য পরীক্ষার খোঁজ নিন</a>
+<a class="btn" href="https://wa.me/8801735149393?text=%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BF%20%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0%20%E0%A6%A6%E0%A6%BF%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%3A%20" target="_blank" rel="noopener">📦 পাইকারি অর্ডার দিন</a>
+<button class="btn" id="copy" type="button">📋 দোকানের ঠিকানা ও নম্বর কপি করুন</button>
+<p id="cp" role="status"></p>
+<details><summary>ঔষধ খাওয়ার নিরাপদ নিয়ম</summary>
+<ul><li>ডাক্তারের বলা মাত্রা ও সময় মেনে ঔষধ খান।</li><li>কেনার সময় মেয়াদ দেখে নিন।</li><li>ঔষধ শিশুদের নাগালের বাইরে রাখুন।</li><li>অন্যের প্রেসক্রিপশনের ঔষধ খাবেন না।</li><li>ঔষধ খেয়ে র‍্যাশ, মুখ ফোলা বা শ্বাসকষ্ট হলে দ্রুত হাসপাতালে যান।</li></ul></details>
+<h2 id="gh"></h2>
+<details><summary id="gs"></summary><div id="gl"></div></details>
+<details><summary id="ps"></summary><div id="pl"></div></details>
+<details><summary id="ts"></summary><ul id="tl"></ul></details>
+<h2>স্বাস্থ্য কর্নার</h2>
+<details><summary>হেলথ টিপস</summary>
+<details><summary>🌿 সাধারণ টিপস</summary><ul>
+<li>প্রতিদিন পর্যাপ্ত নিরাপদ পানি পান করুন। কিডনি বা হার্টের রোগ থাকলে কতটুকু পানি খাবেন তা ডাক্তারের কাছে জেনে নিন।</li>
+<li>খাওয়ার আগে ও টয়লেটের পরে সাবান দিয়ে অন্তত ২০ সেকেন্ড হাত ধুন।</li>
+<li>প্রতিদিন শাকসবজি ও মৌসুমি ফল খান। লবণ, চিনি ও তেল কম খান।</li>
+<li>সপ্তাহে অন্তত ৫ দিন ৩০ মিনিট হাঁটুন।</li>
+<li>বড়রা রাতে ৭–৯ ঘণ্টা ঘুমান।</li>
+<li>ধূমপান ও তামাক, জর্দা-গুল পরিহার করুন।</li>
+<li>বয়স ৪০ পার হলে নিয়মিত প্রেসার ও ডায়াবেটিস পরীক্ষা করান।</li>
+<li>ডাক্তারের পরামর্শ ছাড়া অ্যান্টিবায়োটিক খাবেন না। ডাক্তার দিলে পুরো কোর্স শেষ করুন।</li>
+<li>প্রেসার বা ডায়াবেটিসের ঔষধ নিজে থেকে বন্ধ করবেন না।</li>
+<li>ডায়রিয়া হলে খাবার স্যালাইন খান; প্যাকেটে লেখা পরিমাণ পানিতে পুরো প্যাকেট গুলুন।</li>
+<li>জ্বর হলে ডেঙ্গুর কথা মাথায় রাখুন। ডাক্তার না বললে অ্যাসপিরিন বা ব্যথানাশক (আইবুপ্রোফেন, ডাইক্লোফেনাক) খাবেন না।</li>
+</ul></details>
+<details><summary>🩸 ডায়াবেটিস</summary><ul><li>চিনি, মিষ্টি ও কোমল পানীয় এড়িয়ে চলুন; ভাত-রুটি পরিমিত খান।</li><li>নিয়মিত হাঁটুন ও রক্তের সুগার পরীক্ষা করুন।</li><li>ঔষধ বা ইনসুলিন নিজে থেকে বন্ধ বা কম-বেশি করবেন না।</li><li>প্রতিদিন পা দেখুন; ঘা বা ফোস্কা হলে ডাক্তার দেখান।</li><li>হঠাৎ ঘাম, কাঁপুনি বা মাথা ঘোরা সুগার কমার লক্ষণ হতে পারে। জ্ঞান থাকলে সাথে সাথে ৩ চা চামচ চিনি পানিতে গুলে খান। অজ্ঞান হলে মুখে কিছু দেবেন না, হাসপাতালে নিন।</li></ul></details>
+<details><summary>🫘 কিডনি</summary><ul><li>ডায়াবেটিস ও প্রেসার নিয়ন্ত্রণে রাখুন।</li><li>ডাক্তারের পরামর্শ ছাড়া ব্যথার ঔষধ বা ভেষজ ঔষধ খাবেন না।</li><li>লবণ কম খান।</li><li>কিডনি রোগ থাকলে পানি, মাছ-মাংস, ডাল ও ফল কতটুকু খাবেন তা ডাক্তারের কাছে জেনে নিন।</li><li>প্রস্রাব খুব কমে গেলে, শরীর ফুলে গেলে বা শ্বাসকষ্ট হলে দ্রুত হাসপাতালে যান।</li></ul></details>
+<details><summary>🤰 গর্ভবতী মা</summary><ul><li>নিয়মিত চেকআপ করান (অন্তত ৪ বার, সম্ভব হলে ৮ বার)।</li><li>ডাক্তারের পরামর্শমতো আয়রন, ফলিক অ্যাসিড ও ক্যালসিয়াম খান।</li><li>ডাক্তার না বললে কোনো ঔষধ খাবেন না।</li><li>হাসপাতালে বা প্রশিক্ষিত ধাত্রীর কাছে প্রসবের পরিকল্পনা করুন।</li><li>রক্তক্ষরণ, পানি ভাঙা, খিঁচুনি, তীব্র মাথা বা পেট ব্যথা, ঝাপসা দেখা, মুখ-হাত ফোলা, জ্বর বা বাচ্চার নড়াচড়া কমলে সাথে সাথে হাসপাতালে যান।</li></ul></details>
+<details><summary>👶 শিশু</summary><ul><li>প্রথম ৬ মাস শুধু বুকের দুধ দিন।</li><li>সময়মতো সব টিকা দিন।</li><li>শিশুর ঔষধের মাত্রা ডাক্তার বা ফার্মাসিস্টের কাছে জেনে নিন।</li><li>৩ মাসের কম বয়সে জ্বর, দুধ না টানা, দ্রুত শ্বাস, খিঁচুনি বা নেতিয়ে পড়লে দ্রুত হাসপাতালে নিন।</li></ul></details>
+<details><summary>❤️ প্রেসার ও হার্ট</summary><ul><li>লবণ ও ভাজাপোড়া কম খান।</li><li>ধূমপান ছাড়ুন, নিয়মিত হাঁটুন।</li><li>প্রেসার ভালো থাকলেও ঔষধ নিজে থেকে বন্ধ করবেন না।</li><li>বুকে চাপ বা ব্যথা, মুখ বেঁকে যাওয়া, হাত-পা অবশ বা কথা জড়ালে সাথে সাথে হাসপাতালে যান।</li></ul></details>
+<details><summary>👴 বয়স্ক</summary><ul><li>সব ঔষধের তালিকা সাথে রাখুন ও ডাক্তারকে দেখান।</li><li>পড়ে যাওয়া ঠেকাতে ঘরে আলো রাখুন ও মেঝে শুকনো রাখুন।</li><li>হঠাৎ অস্বাভাবিক আচরণ বা বিভ্রান্তি হলে ডাক্তার দেখান।</li></ul></details>
+<details><summary>🌬️ হাঁপানি</summary><ul><li>ধোঁয়া ও ধুলা এড়িয়ে চলুন।</li><li>ইনহেলার সাথে রাখুন ও ব্যবহারের নিয়ম শিখে নিন।</li><li>ইনহেলারে আরাম না পেলে, কথা বলতে কষ্ট হলে বা ঠোঁট নীল হলে দ্রুত হাসপাতালে যান।</li></ul></details>
+<details><summary>🔥 গ্যাস্ট্রিক</summary><ul><li>সময়মতো অল্প করে খান; ঝাল-তেল কম খান।</li><li>খাওয়ার পরপরই শুয়ে পড়বেন না।</li><li>দীর্ঘদিন নিজে নিজে গ্যাসের ঔষধ খাবেন না।</li><li>কালো পায়খানা, রক্তবমি বা ওজন কমলে ডাক্তার দেখান।</li></ul></details>
+<details><summary>🦟 ডেঙ্গু</summary><ul><li>জ্বর হলে দ্রুত রক্ত পরীক্ষা করান।</li><li>প্যারাসিটামল প্যাকেটের নিয়মে খান; অ্যাসপিরিন, আইবুপ্রোফেন, ডাইক্লোফেনাক খাবেন না।</li><li>প্রচুর তরল খান, তবে কিডনি বা হার্টের রোগে ডাক্তারের পরামর্শ নিন।</li><li>পেটে তীব্র ব্যথা, বারবার বমি, রক্তপাত বা খুব দুর্বল লাগলে হাসপাতালে যান।</li><li>মশারি ব্যবহার করুন, জমা পানি ফেলে দিন।</li></ul></details>
+<details><summary>💧 ডায়রিয়া</summary><ul><li>খাবার স্যালাইন প্যাকেটে লেখা পরিমাণ পানিতে গুলে বারবার খান।</li><li>শিশুকে বুকের দুধ ও খাবার চালিয়ে যান; জিংক ডাক্তারের পরামর্শে দিন।</li><li>রক্ত পায়খানা, পানি খেতে না পারা, চোখ বসে যাওয়া বা প্রস্রাব কমলে হাসপাতালে যান।</li></ul></details>
+
+<p>বুকে ব্যথা, শ্বাসকষ্ট, অজ্ঞান হওয়া বা শরীরের এক পাশ হঠাৎ অবশ হলে দেরি না করে হাসপাতালে যান।</p>
+</details>
+<details><summary>ওজন ঠিক আছে কিনা দেখুন (BMI)</summary>
+<p>শুধু প্রাপ্তবয়স্কদের জন্য; গর্ভাবস্থায় প্রযোজ্য নয়।</p>
+<label>ওজন (কেজি)<input id="w" type="number" inputmode="decimal"></label>
+<label>উচ্চতা (ফুট)<input id="f" type="number" inputmode="numeric"></label>
+<label>উচ্চতা (ইঞ্চি)<input id="i" type="number" inputmode="decimal"></label>
+<button class="btn" id="calc" type="button">হিসাব করুন</button>
+<p id="res" role="status"></p>
+</details>
+<h2>মজার ও কাজের টুল</h2>
+<button class="btn" id="tipb" type="button">✨ আজকের একটি হেলথ টিপস</button>
+<p class="box" id="tipo" role="status">বাটনে চাপ দিন।</p>
+<details><summary>⏰ আমার ঔষধের রুটিন</summary>
+<label>ঔষধের নাম<input id="rn"></label>
+<label>কখন খাবেন<input id="rt" placeholder="যেমন: সকাল ও রাতে, খাবারের পরে"></label>
+<button class="btn" id="radd" type="button">তালিকায় যোগ করুন</button>
+<ul id="rl"></ul>
+<button class="btn" id="rclr" type="button">তালিকা মুছুন</button>
+<p>তালিকা শুধু এই ফোনে রাখার চেষ্টা করা হয়। এটি অ্যালার্ম দেয় না।</p>
+</details>
+<button class="btn" id="big" type="button">🔠 লেখা বড় / ছোট করুন</button>
+<h2>জরুরি নম্বর</h2>
+<details><summary>🏥 হবিগঞ্জ শহরের হাসপাতাল</summary>
+<p class="hos"><strong>সদর হাসপাতাল (সরকারি)</strong><br><a class="num" href="tel:01716260211">📞 01716260211</a><br><a class="fb" href="https://www.facebook.com/search/top?q=%E0%A6%B8%E0%A6%A6%E0%A6%B0%20%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B2%20%28%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BF%29%20%E0%A6%B9%E0%A6%AC%E0%A6%BF%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C" target="_blank" rel="noopener">🔍 ফেসবুকে খুঁজুন</a></p>
+<p class="hos"><strong>চাঁদের হাসি হাসপাতাল</strong><br><a class="num" href="tel:01767100300">📞 01767100300</a> • <a class="num" href="tel:01767100200">📞 01767100200</a><br><a class="fb" href="https://www.facebook.com/p/Chander-Hasi-Hospital-Ltd-100063748265296/" target="_blank" rel="noopener">📘 ফেসবুক পেজ</a></p>
+<p class="hos"><strong>জমজম মেডিকেল সার্ভিস</strong><br><a class="num" href="tel:01611201401">📞 01611201401</a><br><a class="fb" href="https://www.facebook.com/zamzammedicalservicesltd/" target="_blank" rel="noopener">📘 ফেসবুক পেজ</a></p>
+<p class="hos"><strong>দি ল্যাব এইড হাসপাতাল</strong><br><a class="num" href="tel:01768951866">📞 01768951866</a> • <a class="num" href="tel:01710662996">📞 01710662996</a><br><a class="fb" href="https://www.facebook.com/search/top?q=%E0%A6%A6%E0%A6%BF%20%E0%A6%B2%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AC%20%E0%A6%8F%E0%A6%87%E0%A6%A1%20%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B2%20%E0%A6%B9%E0%A6%AC%E0%A6%BF%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C" target="_blank" rel="noopener">🔍 ফেসবুকে খুঁজুন</a></p>
+<p class="hos"><strong>ফয়েজ জেনারেল হাসপাতাল</strong><br><a class="num" href="tel:01717786500">📞 01717786500</a><br><a class="fb" href="https://www.facebook.com/search/top?q=%E0%A6%AB%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%9C%20%E0%A6%9C%E0%A7%87%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B2%20%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B2%20%E0%A6%B9%E0%A6%AC%E0%A6%BF%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C" target="_blank" rel="noopener">🔍 ফেসবুকে খুঁজুন</a></p>
+<p class="hos"><strong>মাদার কেয়ার হাসপাতাল</strong><br><a class="num" href="tel:01748417742">📞 01748417742</a><br><a class="fb" href="https://www.facebook.com/mchhabiganj/" target="_blank" rel="noopener">📘 ফেসবুক পেজ</a></p>
+<p class="hos"><strong>আল-ইনসাফ স্পেশালাইজড হাসপাতাল</strong><br><a class="num" href="tel:01805521222">📞 01805521222</a><br><a class="fb" href="https://www.facebook.com/search/top?q=%E0%A6%86%E0%A6%B2-%E0%A6%87%E0%A6%A8%E0%A6%B8%E0%A6%BE%E0%A6%AB%20%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B6%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%9C%E0%A6%A1%20%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B2%20%E0%A6%B9%E0%A6%AC%E0%A6%BF%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C" target="_blank" rel="noopener">🔍 ফেসবুকে খুঁজুন</a></p>
+<p class="hos"><strong>এ্যাপোলো হাসপাতাল</strong><br><a class="num" href="tel:01700786055">📞 01700786055</a><br><a class="fb" href="https://www.facebook.com/apollohospitaldiagnostic/" target="_blank" rel="noopener">📘 ফেসবুক পেজ</a></p>
+<p class="hos"><strong>প্যানাসিয়া মেডিএইড হাসপাতাল</strong><br><a class="num" href="tel:01749843410">📞 01749843410</a><br><a class="fb" href="https://www.facebook.com/search/top?q=%E0%A6%AA%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%20%E0%A6%AE%E0%A7%87%E0%A6%A1%E0%A6%BF%E0%A6%8F%E0%A6%87%E0%A6%A1%20%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B2%20%E0%A6%B9%E0%A6%AC%E0%A6%BF%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C" target="_blank" rel="noopener">🔍 ফেসবুকে খুঁজুন</a></p>
+<p class="hos"><strong>মুক্তিযোদ্ধা হায়দার আলী জেনারেল হাসপাতাল</strong><br><a class="num" href="tel:01313082102">📞 01313082102</a><br><a class="fb" href="https://www.facebook.com/search/top?q=%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%20%E0%A6%B9%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%A6%E0%A6%BE%E0%A6%B0%20%E0%A6%86%E0%A6%B2%E0%A7%80%20%E0%A6%9C%E0%A7%87%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B2%20%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B2%20%E0%A6%B9%E0%A6%AC%E0%A6%BF%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C" target="_blank" rel="noopener">🔍 ফেসবুকে খুঁজুন</a></p>
+<p class="hos"><strong>সেন্ট্রাল হসপিটাল</strong><br><a class="num" href="tel:01300938973">📞 01300938973</a><br><a class="fb" href="https://www.facebook.com/search/top?q=%E0%A6%B8%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B2%20%E0%A6%B9%E0%A6%B8%E0%A6%AA%E0%A6%BF%E0%A6%9F%E0%A6%BE%E0%A6%B2%20%E0%A6%B9%E0%A6%AC%E0%A6%BF%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C" target="_blank" rel="noopener">🔍 ফেসবুকে খুঁজুন</a></p>
+<p class="hos"><strong>জাপান বাংলাদেশ হসপিটাল</strong><br><a class="num" href="tel:01720216429">📞 01720216429</a><br><a class="fb" href="https://www.facebook.com/search/top?q=%E0%A6%9C%E0%A6%BE%E0%A6%AA%E0%A6%BE%E0%A6%A8%20%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%20%E0%A6%B9%E0%A6%B8%E0%A6%AA%E0%A6%BF%E0%A6%9F%E0%A6%BE%E0%A6%B2%20%E0%A6%B9%E0%A6%AC%E0%A6%BF%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C" target="_blank" rel="noopener">🔍 ফেসবুকে খুঁজুন</a></p>
+<p class="hos"><strong>এ কে হসপিটাল</strong><br><a class="num" href="tel:01767495924">📞 01767495924</a><br><a class="fb" href="https://www.facebook.com/search/top?q=%E0%A6%8F%20%E0%A6%95%E0%A7%87%20%E0%A6%B9%E0%A6%B8%E0%A6%AA%E0%A6%BF%E0%A6%9F%E0%A6%BE%E0%A6%B2%20%E0%A6%B9%E0%A6%AC%E0%A6%BF%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C" target="_blank" rel="noopener">🔍 ফেসবুকে খুঁজুন</a></p>
+<p class="hos"><strong>মুন জেনারেল হাসপাতাল</strong><br><a class="num" href="tel:01704198585">📞 01704198585</a><br><a class="fb" href="https://www.facebook.com/moonhospitalhabiganj/" target="_blank" rel="noopener">📘 ফেসবুক পেজ</a></p>
+<p class="hos"><strong>মুন ডক্টর'স চেম্বার এন্ড ডায়াগনস্টিক</strong><br><a class="num" href="tel:01704198586">📞 01704198586</a><br><a class="fb" href="https://www.facebook.com/search/top?q=%E0%A6%AE%E0%A7%81%E0%A6%A8%20%E0%A6%A1%E0%A6%95%E0%A7%8D%E0%A6%9F%E0%A6%B0%27%E0%A6%B8%20%E0%A6%9A%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B0%20%E0%A6%8F%E0%A6%A8%E0%A7%8D%E0%A6%A1%20%E0%A6%A1%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%97%E0%A6%A8%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%95%20%E0%A6%B9%E0%A6%AC%E0%A6%BF%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C" target="_blank" rel="noopener">🔍 ফেসবুকে খুঁজুন</a></p>
+<p>নম্বর বদলাতে পারে। জরুরি অবস্থায় ৯৯৯-এ ফোন করুন।</p></details>
+
+<div class="box">জাতীয় জরুরি সেবা (অ্যাম্বুলেন্স): <a class="num" href="tel:999">৯৯৯</a><br>স্বাস্থ্য বাতায়ন (ডাক্তারের পরামর্শ): <a class="num" href="tel:16263">১৬২৬৩</a></div>
+</main>
+<footer>এহসান ফার্মেসী<br>বুল্লা সড়ক বাজার, লাখাই<br><a href="tel:+8801743426765">০১৭৪৩৪২৬৭৬৫</a></footer>
+<script>
+document.getElementById('sms').addEventListener('click',function(e){
+var v=['n','m','a','o'].map(function(i){return document.getElementById(i).value.trim()});
+var err=document.getElementById('err');
+if(!v[0]||!v[1]||!v[3]){e.preventDefault();err.textContent=window.EN?'Enter your name, mobile number and medicine.':'নাম, মোবাইল নম্বর ও ঔষধের নাম লিখুন।';return}
+err.textContent='';
+this.href='sms:+8801743426765?body='+encodeURIComponent('অর্ডার\nনাম: '+v[0]+'\nমোবাইল: '+v[1]+'\nঠিকানা: '+v[2]+'\nঔষধ: '+v[3]);
+});
+
+(function(){
+var h=(new Date().getUTCHours()+6)%24;
+window.stat=function(){var e=window.EN;document.getElementById('st').textContent=(h>=9&&h<22?(e?'🟢 Open now':'🟢 এখন খোলা'):(e?'🔴 Closed now':'🔴 এখন বন্ধ'))+(e?' • 9 AM – 10 PM':' • সকাল ৯টা – রাত ১০টা')};stat();
+document.getElementById('calc').onclick=function(){
+function g(x){return parseFloat(document.getElementById(x).value)||0}
+var w=g('w'),m=(g('f')*12+g('i'))*0.0254,r=document.getElementById('res');
+if(w<20||w>300||m<1||m>2.5){r.textContent=window.EN?'Enter a valid weight and height.':'সঠিক ওজন ও উচ্চতা লিখুন।';return}
+var b=Math.round(w/m/m*10)/10;
+if(window.EN){r.textContent='Your BMI '+b+' — '+(b<18.5?'underweight':b<23?'normal':b<27.5?'overweight':'obese')+'. Ask a doctor for details.';return}r.textContent='আপনার BMI '+b.toLocaleString('bn-BD')+' — '+(b<18.5?'ওজন কম':b<23?'স্বাভাবিক':b<27.5?'ওজন বেশি':'স্থূলতা')+'। বিস্তারিত জানতে ডাক্তারের পরামর্শ নিন।';
+};
+})();
+</script>
+<script>
+document.getElementById('copy').onclick=function(){
+var t='এহসান ফার্মেসী, বুল্লা সড়ক বাজার, লাখাই, হবিগঞ্জ। ফোন: 01743426765',o=document.getElementById('cp');
+function no(){o.textContent=t}
+try{navigator.clipboard.writeText(t).then(function(){o.textContent=window.EN?'Copied.':'কপি হয়েছে।'},no)}catch(e){no()}
+};
+</script>
+<script>
+(function(){var i=document.getElementById('med'),a=document.getElementById('gp');
+i.oninput=function(){a.href='https://www.google.com/search?q='+encodeURIComponent((i.value.trim()||'medicine')+' price in Bangladesh')};
+i.onkeydown=function(e){if(e.key==='Enter')a.click()};})();
+</script>
+<nav class="bar"><a class="btn" href="tel:+8801743426765">📞 কল করুন</a><a class="btn" href="https://wa.me/8801735149393" target="_blank" rel="noopener">💬 হোয়াটসঅ্যাপ</a></nav>
+<script>
+(function(){
+function $(x){return document.getElementById(x)}
+var t=['পর্যাপ্ত নিরাপদ পানি পান করুন; কিডনি বা হার্টের রোগ থাকলে ডাক্তারের বলা পরিমাণে।','খাওয়ার আগে সাবান দিয়ে হাত ধুন।','খাবারে বাড়তি লবণ খাবেন না।','প্রতিদিন কিছুক্ষণ হাঁটুন।','ঔষধ কেনার সময় মেয়াদ দেখে নিন।','ডাক্তারের পরামর্শ ছাড়া অ্যান্টিবায়োটিক খাবেন না।'],k=0;
+$('tipb').onclick=function(){$('tipo').textContent=(window.EN?['Drink enough safe water; with kidney or heart disease, as your doctor says.','Wash your hands with soap before eating.','Do not add extra salt to food.','Walk for a while every day.','Check the expiry date when buying medicine.','No antibiotics without a doctor\'s advice.']:t)[k++%t.length]};
+var list=[];try{list=JSON.parse(localStorage.getItem('rx'))||[]}catch(e){}
+function show(){$('rl').textContent='';list.forEach(function(x){var l=document.createElement('li');l.textContent=x;$('rl').appendChild(l)});try{localStorage.setItem('rx',JSON.stringify(list))}catch(e){}}
+$('radd').onclick=function(){var n=$('rn').value.trim();if(!n)return;var w=$('rt').value.trim();list.push(w?n+' — '+w:n);$('rn').value=$('rt').value='';show()};
+$('rclr').onclick=function(){list=[];show()};
+$('big').onclick=function(){var b=document.body.style;b.fontSize=b.fontSize?'':'21px'};
+show();
+})();
+</script>
+<button id="lang" type="button">English</button>
+<script>
+(function(){
+var D={"📘 ফেসবুক পেজ": "📘 Facebook page", "🔍 ফেসবুকে খুঁজুন": "🔍 Search on Facebook", "🚚 ফ্রি হোম ডেলিভারি": "🚚 Free Home Delivery", "২০০০ টাকার বেশি অর্ডারে": "On orders over 2000 taka", "ডাক্তার খুঁজুন": "Find a Doctor", "👨‍⚕️ ডাক্তার খুঁজুন": "👨‍⚕️ Find a Doctor", "ডা. রেজা": "Dr. Reza", "নাক, কান ও গলা বিশেষজ্ঞ": "Ear, Nose & Throat Specialist", "ডা. উম্মে কাশমিরা": "Dr. Umme Kashmira", "গাইনী বিশেষজ্ঞ": "Gynaecology Specialist", "চেম্বার ও রোগী দেখার সময় শিগগিরই যোগ হবে।": "Chamber and visiting hours will be added soon.", "মুন জেনারেল হাসপাতাল": "Moon General Hospital", "মুন ডক্টর'স চেম্বার এন্ড ডায়াগনস্টিক": "Moon Doctor's Chamber & Diagnostic", "আল-ইনসাফ স্পেশালাইজড হাসপাতাল": "Al-Insaf Specialized Hospital", "এ্যাপোলো হাসপাতাল": "Apollo Hospital", "প্যানাসিয়া মেডিএইড হাসপাতাল": "Panacea Mediaid Hospital", "মুক্তিযোদ্ধা হায়দার আলী জেনারেল হাসপাতাল": "Muktijoddha Haider Ali General Hospital", "সেন্ট্রাল হসপিটাল": "Central Hospital", "জাপান বাংলাদেশ হসপিটাল": "Japan Bangladesh Hospital", "এ কে হসপিটাল": "A K Hospital", "সদর হাসপাতাল (সরকারি)": "Sadar Hospital (Government)", "চাঁদের হাসি হাসপাতাল": "Chander Hashi Hospital", "জমজম মেডিকেল সার্ভিস": "Zam Zam Medical Services", "দি ল্যাব এইড হাসপাতাল": "The Lab Aid Hospital", "ফয়েজ জেনারেল হাসপাতাল": "Foyez General Hospital", "মাদার কেয়ার হাসপাতাল": "Mother Care Hospital", "🏥 হবিগঞ্জ শহরের হাসপাতাল": "🏥 Hospitals in Habiganj town", "নম্বর বদলাতে পারে। জরুরি অবস্থায় ৯৯৯-এ ফোন করুন।": "Numbers can change. In an emergency call 999.", "এহসান ফার্মেসী": "Ahsan Pharmacy", "স্বত্বাধিকারী: মো. রুহুল এহসান": "Proprietor: Md. Ruhul Ahsan", "বুল্লা সড়ক বাজার, লাখাই, হবিগঞ্জ": "Bulla Sarak Bazar, Lakhai, Habiganj", "প্রতিদিন সকাল ৯টা – রাত ১০টা": "Every day 9 AM – 10 PM", "ফোন": "Call", "হোয়াটসঅ্যাপ": "WhatsApp", "অর্ডার": "Order", "ম্যাপ": "Map", "আমাদের সেবা": "Our Services", "💊 খুচরা ঔষধ": "💊 Retail Medicine", "প্রতিদিনের প্রয়োজনীয় ঔষধ": "Your everyday medicines", "📦 পাইকারি ঔষধ": "📦 Wholesale Medicine", "বেশি পরিমাণে অর্ডার নেওয়া হয়": "Bulk orders accepted", "🩺 স্বাস্থ্য পরীক্ষা": "🩺 Health Checks", "ডায়াবেটিস, প্রেসার ইত্যাদি": "Diabetes, blood pressure etc.", "🚚 হোম ডেলিভারি": "🚚 Home Delivery", "পাইকারি অর্ডারে": "On wholesale orders", "অনলাইন অর্ডার": "Online Order", "ওয়েবসাইটে অর্ডার": "Order on the website", "আপনার নাম": "Your name", "মোবাইল নম্বর": "Mobile number", "ঠিকানা": "Address", "ঔষধের নাম ও পরিমাণ": "Medicine names and quantity", "অর্ডার SMS-এ পাঠান": "Send order by SMS", "মেসেজ অ্যাপে Send চাপলে তবেই অর্ডার যাবে।": "The order is sent only when you press Send in your message app.", "হোয়াটসঅ্যাপে অর্ডার / প্রেসক্রিপশনের ছবি পাঠান": "Order on WhatsApp / send prescription photo", "প্রেসক্রিপশনের ঔষধের জন্য প্রেসক্রিপশন দেখাতে হবে।": "Prescription medicines require a prescription.", "ঔষধের দাম জানুন": "Check Medicine Prices", "ঔষধের নাম (ইংরেজিতে)": "Medicine name (in English)", "যেমন: Napa 500": "e.g. Napa 500", "🔎 গুগলে দাম দেখুন": "🔎 Search price on Google", "আরোগ্য (Arogga)": "Arogga", "অনলাইনের দাম বদলাতে পারে এবং দোকানের দামের সাথে না-ও মিলতে পারে।": "Online prices can change and may differ from the shop price.", "আরও সুবিধা": "More Services", "🩺 স্বাস্থ্য পরীক্ষার খোঁজ নিন": "🩺 Ask about health checks", "📦 পাইকারি অর্ডার দিন": "📦 Place a wholesale order", "📋 দোকানের ঠিকানা ও নম্বর কপি করুন": "📋 Copy shop address and number", "ঔষধ খাওয়ার নিরাপদ নিয়ম": "Using medicines safely", "ডাক্তারের বলা মাত্রা ও সময় মেনে ঔষধ খান।": "Take medicines in the dose and at the times your doctor told you.", "কেনার সময় মেয়াদ দেখে নিন।": "Check the expiry date when buying.", "ঔষধ শিশুদের নাগালের বাইরে রাখুন।": "Keep medicines out of children's reach.", "অন্যের প্রেসক্রিপশনের ঔষধ খাবেন না।": "Do not take medicine prescribed for someone else.", "ঔষধ খেয়ে র‍্যাশ, মুখ ফোলা বা শ্বাসকষ্ট হলে দ্রুত হাসপাতালে যান।": "If a medicine causes rash, face swelling or breathing trouble, go to hospital quickly.", "স্বাস্থ্য কর্নার": "Health Corner", "হেলথ টিপস": "Health Tips", "🌿 সাধারণ টিপস": "🌿 General Tips", "প্রতিদিন পর্যাপ্ত নিরাপদ পানি পান করুন। কিডনি বা হার্টের রোগ থাকলে কতটুকু পানি খাবেন তা ডাক্তারের কাছে জেনে নিন।": "Drink enough safe water every day. With kidney or heart disease, ask your doctor how much.", "খাওয়ার আগে ও টয়লেটের পরে সাবান দিয়ে অন্তত ২০ সেকেন্ড হাত ধুন।": "Wash hands with soap for at least 20 seconds before eating and after the toilet.", "প্রতিদিন শাকসবজি ও মৌসুমি ফল খান। লবণ, চিনি ও তেল কম খান।": "Eat vegetables and seasonal fruit daily. Cut down salt, sugar and oil.", "সপ্তাহে অন্তত ৫ দিন ৩০ মিনিট হাঁটুন।": "Walk 30 minutes at least 5 days a week.", "বড়রা রাতে ৭–৯ ঘণ্টা ঘুমান।": "Adults should sleep 7–9 hours a night.", "ধূমপান ও তামাক, জর্দা-গুল পরিহার করুন।": "Avoid smoking, tobacco, zarda and gul.", "বয়স ৪০ পার হলে নিয়মিত প্রেসার ও ডায়াবেটিস পরীক্ষা করান।": "After age 40, check blood pressure and sugar regularly.", "ডাক্তারের পরামর্শ ছাড়া অ্যান্টিবায়োটিক খাবেন না। ডাক্তার দিলে পুরো কোর্স শেষ করুন।": "Do not take antibiotics without a doctor's advice. If prescribed, finish the full course.", "প্রেসার বা ডায়াবেটিসের ঔষধ নিজে থেকে বন্ধ করবেন না।": "Do not stop blood pressure or diabetes medicine on your own.", "ডায়রিয়া হলে খাবার স্যালাইন খান; প্যাকেটে লেখা পরিমাণ পানিতে পুরো প্যাকেট গুলুন।": "For diarrhoea take oral saline; dissolve the whole packet in the amount of water written on it.", "জ্বর হলে ডেঙ্গুর কথা মাথায় রাখুন। ডাক্তার না বললে অ্যাসপিরিন বা ব্যথানাশক (আইবুপ্রোফেন, ডাইক্লোফেনাক) খাবেন না।": "With fever, keep dengue in mind. Do not take aspirin or painkillers (ibuprofen, diclofenac) unless a doctor says so.", "🩸 ডায়াবেটিস": "🩸 Diabetes", "চিনি, মিষ্টি ও কোমল পানীয় এড়িয়ে চলুন; ভাত-রুটি পরিমিত খান।": "Avoid sugar, sweets and soft drinks; eat rice and bread in moderation.", "নিয়মিত হাঁটুন ও রক্তের সুগার পরীক্ষা করুন।": "Walk regularly and test your blood sugar.", "ঔষধ বা ইনসুলিন নিজে থেকে বন্ধ বা কম-বেশি করবেন না।": "Do not stop or change medicine or insulin on your own.", "প্রতিদিন পা দেখুন; ঘা বা ফোস্কা হলে ডাক্তার দেখান।": "Check your feet daily; see a doctor for sores or blisters.", "হঠাৎ ঘাম, কাঁপুনি বা মাথা ঘোরা সুগার কমার লক্ষণ হতে পারে। জ্ঞান থাকলে সাথে সাথে ৩ চা চামচ চিনি পানিতে গুলে খান। অজ্ঞান হলে মুখে কিছু দেবেন না, হাসপাতালে নিন।": "Sudden sweating, shaking or dizziness can mean low sugar. If awake, take 3 teaspoons of sugar in water at once. If unconscious, give nothing by mouth; go to hospital.", "🫘 কিডনি": "🫘 Kidney", "ডায়াবেটিস ও প্রেসার নিয়ন্ত্রণে রাখুন।": "Keep diabetes and blood pressure under control.", "ডাক্তারের পরামর্শ ছাড়া ব্যথার ঔষধ বা ভেষজ ঔষধ খাবেন না।": "Do not take painkillers or herbal remedies without a doctor's advice.", "লবণ কম খান।": "Eat less salt.", "কিডনি রোগ থাকলে পানি, মাছ-মাংস, ডাল ও ফল কতটুকু খাবেন তা ডাক্তারের কাছে জেনে নিন।": "With kidney disease, ask your doctor how much water, fish, meat, lentils and fruit to have.", "প্রস্রাব খুব কমে গেলে, শরীর ফুলে গেলে বা শ্বাসকষ্ট হলে দ্রুত হাসপাতালে যান।": "If urine drops sharply, the body swells or breathing is hard, go to hospital quickly.", "🤰 গর্ভবতী মা": "🤰 Pregnancy", "নিয়মিত চেকআপ করান (অন্তত ৪ বার, সম্ভব হলে ৮ বার)।": "Have regular check-ups (at least 4, ideally 8).", "ডাক্তারের পরামর্শমতো আয়রন, ফলিক অ্যাসিড ও ক্যালসিয়াম খান।": "Take iron, folic acid and calcium as your doctor advises.", "ডাক্তার না বললে কোনো ঔষধ খাবেন না।": "Take no medicine unless a doctor says so.", "হাসপাতালে বা প্রশিক্ষিত ধাত্রীর কাছে প্রসবের পরিকল্পনা করুন।": "Plan to give birth in hospital or with a trained birth attendant.", "রক্তক্ষরণ, পানি ভাঙা, খিঁচুনি, তীব্র মাথা বা পেট ব্যথা, ঝাপসা দেখা, মুখ-হাত ফোলা, জ্বর বা বাচ্চার নড়াচড়া কমলে সাথে সাথে হাসপাতালে যান।": "Go to hospital at once for bleeding, waters breaking, fits, severe head or belly pain, blurred vision, swollen face or hands, fever, or less baby movement.", "👶 শিশু": "👶 Children", "প্রথম ৬ মাস শুধু বুকের দুধ দিন।": "Give only breast milk for the first 6 months.", "সময়মতো সব টিকা দিন।": "Give all vaccines on time.", "শিশুর ঔষধের মাত্রা ডাক্তার বা ফার্মাসিস্টের কাছে জেনে নিন।": "Ask a doctor or pharmacist about the right medicine dose for a child.", "৩ মাসের কম বয়সে জ্বর, দুধ না টানা, দ্রুত শ্বাস, খিঁচুনি বা নেতিয়ে পড়লে দ্রুত হাসপাতালে নিন।": "Under 3 months: go to hospital quickly for fever, not feeding, fast breathing, fits or floppiness.", "❤️ প্রেসার ও হার্ট": "❤️ Blood Pressure & Heart", "লবণ ও ভাজাপোড়া কম খান।": "Eat less salt and fried food.", "ধূমপান ছাড়ুন, নিয়মিত হাঁটুন।": "Quit smoking and walk regularly.", "প্রেসার ভালো থাকলেও ঔষধ নিজে থেকে বন্ধ করবেন না।": "Even if your pressure is fine, do not stop medicine on your own.", "বুকে চাপ বা ব্যথা, মুখ বেঁকে যাওয়া, হাত-পা অবশ বা কথা জড়ালে সাথে সাথে হাসপাতালে যান।": "Go to hospital at once for chest pain or pressure, a drooping face, a numb arm or leg, or slurred speech.", "👴 বয়স্ক": "👴 Older People", "সব ঔষধের তালিকা সাথে রাখুন ও ডাক্তারকে দেখান।": "Keep a list of all medicines and show it to the doctor.", "পড়ে যাওয়া ঠেকাতে ঘরে আলো রাখুন ও মেঝে শুকনো রাখুন।": "Prevent falls: keep rooms lit and floors dry.", "হঠাৎ অস্বাভাবিক আচরণ বা বিভ্রান্তি হলে ডাক্তার দেখান।": "See a doctor for sudden unusual behaviour or confusion.", "🌬️ হাঁপানি": "🌬️ Asthma", "ধোঁয়া ও ধুলা এড়িয়ে চলুন।": "Avoid smoke and dust.", "ইনহেলার সাথে রাখুন ও ব্যবহারের নিয়ম শিখে নিন।": "Carry your inhaler and learn how to use it.", "ইনহেলারে আরাম না পেলে, কথা বলতে কষ্ট হলে বা ঠোঁট নীল হলে দ্রুত হাসপাতালে যান।": "If the inhaler does not help, talking is hard or lips turn blue, go to hospital quickly.", "🔥 গ্যাস্ট্রিক": "🔥 Gastric", "সময়মতো অল্প করে খান; ঝাল-তেল কম খান।": "Eat small meals on time; less chilli and oil.", "খাওয়ার পরপরই শুয়ে পড়বেন না।": "Do not lie down right after eating.", "দীর্ঘদিন নিজে নিজে গ্যাসের ঔষধ খাবেন না।": "Do not take gastric medicine on your own for a long time.", "কালো পায়খানা, রক্তবমি বা ওজন কমলে ডাক্তার দেখান।": "See a doctor for black stool, vomiting blood or weight loss.", "🦟 ডেঙ্গু": "🦟 Dengue", "জ্বর হলে দ্রুত রক্ত পরীক্ষা করান।": "With fever, get a blood test quickly.", "প্যারাসিটামল প্যাকেটের নিয়মে খান; অ্যাসপিরিন, আইবুপ্রোফেন, ডাইক্লোফেনাক খাবেন না।": "Take paracetamol as the pack directs; no aspirin, ibuprofen or diclofenac.", "প্রচুর তরল খান, তবে কিডনি বা হার্টের রোগে ডাক্তারের পরামর্শ নিন।": "Drink plenty of fluids; with kidney or heart disease, ask a doctor.", "পেটে তীব্র ব্যথা, বারবার বমি, রক্তপাত বা খুব দুর্বল লাগলে হাসপাতালে যান।": "Go to hospital for severe belly pain, repeated vomiting, bleeding or great weakness.", "মশারি ব্যবহার করুন, জমা পানি ফেলে দিন।": "Use a mosquito net and remove standing water.", "💧 ডায়রিয়া": "💧 Diarrhoea", "খাবার স্যালাইন প্যাকেটে লেখা পরিমাণ পানিতে গুলে বারবার খান।": "Drink oral saline often, mixed in the amount of water written on the packet.", "শিশুকে বুকের দুধ ও খাবার চালিয়ে যান; জিংক ডাক্তারের পরামর্শে দিন।": "Keep giving a child breast milk and food; give zinc on a doctor's advice.", "রক্ত পায়খানা, পানি খেতে না পারা, চোখ বসে যাওয়া বা প্রস্রাব কমলে হাসপাতালে যান।": "Go to hospital for bloody stool, being unable to drink, sunken eyes or little urine.", "বুকে ব্যথা, শ্বাসকষ্ট, অজ্ঞান হওয়া বা শরীরের এক পাশ হঠাৎ অবশ হলে দেরি না করে হাসপাতালে যান।": "For chest pain, breathing trouble, fainting or sudden numbness on one side, go to hospital without delay.", "ওজন ঠিক আছে কিনা দেখুন (BMI)": "Check your weight (BMI)", "শুধু প্রাপ্তবয়স্কদের জন্য; গর্ভাবস্থায় প্রযোজ্য নয়।": "Adults only; not for pregnancy.", "ওজন (কেজি)": "Weight (kg)", "উচ্চতা (ফুট)": "Height (feet)", "উচ্চতা (ইঞ্চি)": "Height (inches)", "হিসাব করুন": "Calculate", "মজার ও কাজের টুল": "Handy Tools", "✨ আজকের একটি হেলথ টিপস": "✨ A health tip for today", "বাটনে চাপ দিন।": "Press the button.", "⏰ আমার ঔষধের রুটিন": "⏰ My medicine routine", "ঔষধের নাম": "Medicine name", "কখন খাবেন": "When to take", "যেমন: সকাল ও রাতে, খাবারের পরে": "e.g. morning and night, after food", "তালিকায় যোগ করুন": "Add to list", "তালিকা মুছুন": "Clear list", "তালিকা শুধু এই ফোনে রাখার চেষ্টা করা হয়। এটি অ্যালার্ম দেয় না।": "The list is kept only on this phone where possible. It gives no alarm.", "🔠 লেখা বড় / ছোট করুন": "🔠 Bigger / smaller text", "জরুরি নম্বর": "Emergency Numbers", "জাতীয় জরুরি সেবা (অ্যাম্বুলেন্স):": "National emergency service (ambulance):", "৯৯৯": "999", "স্বাস্থ্য বাতায়ন (ডাক্তারের পরামর্শ):": "Shasthyo Batayan (doctor's advice):", "১৬২৬৩": "16263", "বুল্লা সড়ক বাজার, লাখাই": "Bulla Sarak Bazar, Lakhai", "০১৭৪৩৪২৬৭৬৫": "01743426765", "📞 কল করুন": "📞 Call now", "💬 হোয়াটসঅ্যাপ": "💬 WhatsApp"},N=[],w=document.createTreeWalker(document.body,4),n;
+while(n=w.nextNode()){var k=n.nodeValue.trim();if(D[k]&&!/SCRIPT|STYLE/.test(n.parentNode.nodeName))N.push([n,n.nodeValue,k])}
+var P=[].map.call(document.querySelectorAll('[placeholder]'),function(e){return[e,e.placeholder]}),b=document.getElementById('lang');
+function set(e){window.EN=e;document.documentElement.lang=e?'en':'bn';
+N.forEach(function(x){x[0].nodeValue=e?x[1].replace(x[2],D[x[2]]):x[1]});
+P.forEach(function(x){x[0].placeholder=e?D[x[1]]||x[1]:x[1]});
+b.textContent=e?'বাংলা':'English';['res','err','cp'].forEach(function(i){document.getElementById(i).textContent=''});
+if(window.stat)stat();try{localStorage.setItem('lang',e?'en':'bn')}catch(_){}}
+b.onclick=function(){set(!window.EN)};
+try{if(localStorage.getItem('lang')==='en')set(true)}catch(_){}
+})();
+</script>
+<script>
+(function(){
+var G=[["ঢাকা মেডিকেল কলেজ হাসপাতাল", "Dhaka Medical College Hospital", "সব ধরনের রোগ ও জরুরি চিকিৎসা", "All illnesses and emergencies", "বকশীবাজার, ঢাকা", "Bakshibazar, Dhaka"], ["জাতীয় হৃদরোগ ইনস্টিটিউট", "National Institute of Cardiovascular Diseases", "হার্ট", "Heart", "শেরেবাংলা নগর, ঢাকা", "Sher-e-Bangla Nagar, Dhaka"], ["জাতীয় ক্যান্সার গবেষণা ইনস্টিটিউট ও হাসপাতাল", "National Institute of Cancer Research & Hospital", "ক্যান্সার", "Cancer", "মহাখালী, ঢাকা", "Mohakhali, Dhaka"], ["জাতীয় কিডনি ডিজিজেস অ্যান্ড ইউরোলজি ইনস্টিটিউট", "National Institute of Kidney Diseases & Urology", "কিডনি ও মূত্রতন্ত্র", "Kidney and urinary system", "শেরেবাংলা নগর, ঢাকা", "Sher-e-Bangla Nagar, Dhaka"], ["ন্যাশনাল ইনস্টিটিউট অব নিউরোসায়েন্সেস", "National Institute of Neurosciences", "ব্রেইন, স্ট্রোক ও স্নায়ু", "Brain, stroke and nerves", "আগারগাঁও, ঢাকা", "Agargaon, Dhaka"], ["পঙ্গু হাসপাতাল (নিটোর)", "NITOR (Pangu Hospital)", "হাড়ভাঙা, জোড়া ও দুর্ঘটনার আঘাত", "Fractures, joints and injuries", "শেরেবাংলা নগর, ঢাকা", "Sher-e-Bangla Nagar, Dhaka"], ["জাতীয় বক্ষব্যাধি ইনস্টিটিউট", "National Institute of Diseases of the Chest", "ফুসফুস, যক্ষ্মা ও হাঁপানি", "Lungs, TB and asthma", "মহাখালী, ঢাকা", "Mohakhali, Dhaka"], ["জাতীয় চক্ষু বিজ্ঞান ইনস্টিটিউট", "National Institute of Ophthalmology", "চোখ", "Eyes", "শেরেবাংলা নগর, ঢাকা", "Sher-e-Bangla Nagar, Dhaka"], ["সিলেট এমএজি ওসমানী মেডিকেল কলেজ হাসপাতাল", "Sylhet MAG Osmani Medical College Hospital", "সব ধরনের রোগ ও জরুরি চিকিৎসা", "All illnesses and emergencies", "মেডিকেল রোড, সিলেট", "Medical Road, Sylhet"]],P=[["স্কয়ার হাসপাতাল", "Square Hospital", "বিভিন্ন বিশেষজ্ঞ বিভাগ", "Many specialist departments", "পান্থপথ, ঢাকা", "Panthapath, Dhaka"], ["এভারকেয়ার হাসপাতাল", "Evercare Hospital", "বিভিন্ন বিশেষজ্ঞ বিভাগ", "Many specialist departments", "বসুন্ধরা আবাসিক এলাকা, ঢাকা", "Bashundhara R/A, Dhaka"], ["ইউনাইটেড হাসপাতাল", "United Hospital", "হার্টসহ বিভিন্ন বিশেষজ্ঞ বিভাগ", "Heart and other specialties", "গুলশান-২, ঢাকা", "Gulshan-2, Dhaka"], ["ন্যাশনাল হার্ট ফাউন্ডেশন হাসপাতাল (অলাভজনক)", "National Heart Foundation Hospital (non-profit)", "হার্ট", "Heart", "মিরপুর-২, ঢাকা", "Mirpur-2, Dhaka"], ["বারডেম হাসপাতাল (অলাভজনক)", "BIRDEM Hospital (non-profit)", "ডায়াবেটিস ও এর জটিলতা", "Diabetes and its complications", "শাহবাগ, ঢাকা", "Shahbagh, Dhaka"], ["মাউন্ট এডোরা হাসপাতাল", "Mount Adora Hospital", "বিভিন্ন বিশেষজ্ঞ বিভাগ", "Many specialist departments", "নয়াসড়ক, সিলেট", "Nayasarak, Sylhet"]];
+function $(x){return document.getElementById(x)}
+function add(p,t,x){var e=document.createElement(t);e.textContent=x;p.appendChild(e);return e}
+function draw(){
+var e=window.EN?1:0;function T(b,n){return e?n:b}
+$('gh').textContent=T('দেশের হাসপাতাল গাইড','Hospital Guide');
+$('gs').textContent=T('🏛️ সরকারি হাসপাতাল','🏛️ Government Hospitals');
+$('ps').textContent=T('🏨 বেসরকারি হাসপাতাল','🏨 Private Hospitals');
+$('ts').textContent=T('🚌 যাতায়াত ও খরচ (আনুমানিক)','🚌 Travel and costs (approximate)');
+[[G,'gl',1],[P,'pl',0]].forEach(function(g){var box=$(g[1]);box.textContent='';g[0].forEach(function(h){
+var c=add(box,'div','');c.className='box';add(c,'b',h[e]);
+add(c,'div',T('যে জন্য: ','For: ')+h[2+e]);add(c,'div',T('ঠিকানা: ','Address: ')+h[4+e]);
+add(c,'div',h[5].indexOf('Sylhet')>-1?T('যাতায়াত: হবিগঞ্জ থেকে বাসে সিলেট, তারপর সিএনজি বা রিকশা।','Travel: bus from Habiganj to Sylhet, then CNG or rickshaw.'):T('যাতায়াত: বাস বা ট্রেনে ঢাকা, তারপর সিএনজি বা রাইড শেয়ার।','Travel: bus or train to Dhaka, then CNG or ride share.'));
+add(c,'div',g[2]?T('খরচ: টিকিট ফি কম; পরীক্ষা, ঔষধ ও ভর্তি খরচ আলাদা।','Cost: low ticket fee; tests, medicine and admission extra.'):T('খরচ: সরকারির চেয়ে অনেক বেশি; আগে জেনে নিন।','Cost: much higher than government; ask first.'));
+var a=add(c,'a',T('📍 ম্যাপে দেখুন','📍 Open in map'));a.className='btn';a.target='_blank';a.rel='noopener';a.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(h[1]+', '+h[5]);
+})});
+var u=$('tl');u.textContent='';
+(e?['Habiganj to Dhaka non-AC bus: about 460 taka per person.','Shayestaganj to Dhaka train (Shovan chair): about 235–260 taka.','Also budget for local transport, food, tests, medicine and a place to stay.','Take old prescriptions, reports, your medicine list and ID card.','In an emergency go to the nearest hospital first, or call 999.','Fares change; check before you travel.']
+:['হবিগঞ্জ থেকে ঢাকা নন-এসি বাস: জনপ্রতি প্রায় ৪৬০ টাকা।','শায়েস্তাগঞ্জ থেকে ঢাকা ট্রেন (শোভন চেয়ার): প্রায় ২৩৫–২৬০ টাকা।','স্থানীয় যাতায়াত, খাবার, পরীক্ষা, ঔষধ ও থাকার খরচও হিসাবে রাখুন।','পুরোনো প্রেসক্রিপশন, রিপোর্ট, ঔষধের তালিকা ও পরিচয়পত্র সাথে নিন।','জরুরি অবস্থায় আগে কাছের হাসপাতালে যান বা ৯৯৯-এ ফোন করুন।','ভাড়া বদলায়; যাওয়ার আগে জেনে নিন।']).forEach(function(x){add(u,'li',x)});
+}
+var o=window.stat;window.stat=function(){if(o)o();draw()};draw();
+})();
+</script>
+<style>
+#dots{position:fixed;z-index:9;top:calc(10px + env(safe-area-inset-top,0px));left:10px;width:40px;height:40px;border-radius:50%;border:2px solid #e8b84a;background:#fff;color:var(--blue);font:700 1.4rem/1 system-ui;cursor:pointer}
+#adm{position:fixed;inset:0;z-index:20;background:#fff;overflow:auto;padding:calc(16px + env(safe-area-inset-top,0px)) 16px calc(24px + env(safe-area-inset-bottom,0px))}
+#adm>div{max-width:560px;margin:auto}
+#adm .row{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding:8px 0}
+#adm .row button{font:inherit;border:1px solid var(--line);border-radius:8px;background:#fff;padding:2px 10px}
+#adm .short{color:#b3261e;font-weight:700}
+</style>
+<button id="dots" type="button" aria-label="Menu">⋮</button>
+<div id="adm" hidden><div></div></div>
+<script>
+(function(){
+var H0='edbd9c01d80e66c02e3ec805529e0f7c9bee7ae5ab9ba1443837d37acb022bf7',root=document.getElementById('adm'),box=root.firstChild,inside=false;
+function T(b,e){return window.EN?e:b}
+function get(k){try{return localStorage.getItem(k)}catch(_){return null}}
+function put(k,v){try{localStorage.setItem(k,v);return true}catch(_){return false}}
+function add(t,x,p){var e=document.createElement(t);if(x)e.textContent=x;(p||box).appendChild(e);return e}
+function btn(x,f,p){var b=add('button',x,p);b.type='button';b.className=p?'':'btn';b.onclick=f;return b}
+function field(x,type){var l=add('label',x),i=add('input','',l);i.type=type||'text';return i}
+function hash(x){return crypto.subtle.digest('SHA-256',new TextEncoder().encode(x)).then(function(b){return [].map.call(new Uint8Array(b),function(v){return('0'+v.toString(16)).slice(-2)}).join('')})}
+function page(title){box.textContent='';btn(T('✕ বন্ধ করুন','✕ Close'),function(){root.hidden=true;inside=false});if(inside)btn(T('← মেনু','← Menu'),menu);add('h2',title)}
+var db=null,unsub=null,dbp=window.claude&&claude.use?claude.use('db'):Promise.resolve(null);
+function cloud(){return dbp.then(function(d){if(!d)throw 0;db=d;return d.doc('admin/auth').get()}).then(function(n){return n.exists?n.data().h:H0})}
+function off(){return T('অনলাইন স্টোরেজে যুক্ত হওয়া যায়নি। ইন্টারনেট দেখুন এবং মালিকের Claude অ্যাকাউন্টে লগইন থাকা ফোনে খুলুন।','Could not reach online storage. Check the internet and open this on a phone signed in to the owner’s Claude account.')}
+function login(){page(T('এডমিন লগইন','Admin Login'));var u=field(T('ইউজার নেম','Username')),p=field(T('পাসওয়ার্ড','Password'),'password'),m=add('p');
+btn(T('লগইন','Log in'),function(){m.textContent=T('অপেক্ষা করুন…','Please wait…');Promise.all([hash(p.value),cloud()]).then(function(r){if(u.value.trim()==='Admin'&&r[0]===r[1]){inside=true;menu()}else m.textContent=T('ইউজার নেম বা পাসওয়ার্ড ভুল।','Wrong username or password.')},function(){m.textContent=off()})})}
+function menu(){page(T('এডমিন প্যানেল','Admin Panel'));btn(T('📦 স্টক হিসাব','📦 Stock'),stock);btn(T('⚙️ অ্যাপ সেটিংস','⚙️ App Settings'),settings)}
+function settings(){page(T('অ্যাপ সেটিংস','App Settings'));
+var a=add('a',T('✏️ ওয়েবসাইটে যোগ / সংশোধন / ডিলিট (Claude-এ যান)','✏️ Add / edit / delete website content (open Claude)'));a.className='btn';a.href='https://claude.ai/recents';a.target='_blank';a.rel='noopener';
+add('p',T('ওয়েবসাইট বানানোর চ্যাটটি খুলে যা বদলাতে চান লিখুন।','Open the website chat and write what to change.'));
+btn(T('🔑 পাসওয়ার্ড পরিবর্তন','🔑 Change password'),password)}
+function password(){page(T('পাসওয়ার্ড পরিবর্তন','Change Password'));var o=field(T('বর্তমান পাসওয়ার্ড','Current password'),'password'),n=field(T('নতুন পাসওয়ার্ড (অন্তত ৮ অক্ষর)','New password (8+ characters)'),'password'),c=field(T('নতুন পাসওয়ার্ড আবার','Repeat new password'),'password'),m=add('p');
+btn(T('সেভ করুন','Save'),function(){if(n.value.length<8||n.value!==c.value){m.textContent=T('নতুন পাসওয়ার্ড অন্তত ৮ অক্ষর হতে হবে এবং দুবার একই লিখতে হবে।','Use 8+ characters and type it the same twice.');return}
+Promise.all([hash(o.value),hash(n.value),cloud()]).then(function(r){if(r[0]!==r[2]){m.textContent=T('বর্তমান পাসওয়ার্ড ভুল।','Current password is wrong.');return}
+return db.doc('admin/auth').set({h:r[1]}).then(function(){m.textContent=T('সব ফোনের জন্য পাসওয়ার্ড বদলেছে।','Password changed for all phones.')})}).catch(function(){m.textContent=off()})})}
+function stock(){page(T('স্টক হিসাব','Stock'));var list=[],col=db.collection('admin/data/stock');
+var n=field(T('ঔষধের নাম','Medicine name')),q=field(T('বর্তমান পরিমাণ','Quantity now'),'number'),min=field(T('কত বা তার কম হলে শর্ট','Short at or below'),'number'),m=add('p');
+function fail(){m.textContent=T('সেভ বা লোড করা যায়নি। ইন্টারনেট দেখে আবার চেষ্টা করুন।','Could not save or load. Check the internet and retry.')}
+function save(x){return hash(x.n.toLowerCase()).then(function(k){return col.doc(k.slice(0,32)).set({n:x.n,q:x.q,m:x.m})})}
+btn(T('যোগ / আপডেট করুন','Add / update'),function(){var name=n.value.trim();if(!name||q.value===''){m.textContent=T('নাম ও পরিমাণ লিখুন।','Enter name and quantity.');return}
+m.textContent=T('সেভ হচ্ছে…','Saving…');save({n:name,q:+q.value,m:+min.value||0}).then(function(){n.value=q.value=min.value='';m.textContent=T('সেভ হয়েছে।','Saved.')},fail)});
+var old=[];try{old=JSON.parse(get('stock'))||[]}catch(_){}
+if(old.length){var ob=btn(T('এই ফোনের আগের হিসাব অনলাইনে তুলুন','Upload this phone’s earlier list'),function(){Promise.all(old.filter(function(x){return !list.some(function(y){return y.n.toLowerCase()===x.n.toLowerCase()})}).map(save)).then(function(){try{localStorage.removeItem('stock')}catch(_){}ob.remove()},fail)})}
+var sum=add('p',T('লোড হচ্ছে…','Loading…')),find=field(T('খুঁজুন','Search')),only=field(T('শুধু শর্ট ঔষধ দেখুন','Show short items only'),'checkbox'),out=add('div');
+function draw(){out.textContent='';sum.textContent=T('মোট ঔষধ: ','Items: ')+list.length+T(' • শর্ট: ',' • Short: ')+list.filter(function(x){return x.q<=x.m}).length;
+list.slice().sort(function(a,b){return a.n.localeCompare(b.n)}).forEach(function(x){var s=x.q<=x.m;if((only.checked&&!s)||x.n.toLowerCase().indexOf(find.value.toLowerCase())<0)return;
+var r=add('div','',out);r.className='row';var t=add('span',x.n+' — '+x.q+(s?T(' (শর্ট)',' (short)'):''),r);if(s)t.className='short';var k=add('span','',r);
+btn('✏️',function(){n.value=x.n;q.value=x.q;min.value=x.m;q.focus()},k);
+var d=btn('🗑',function(){if(d.textContent==='🗑'){d.textContent=T('নিশ্চিত?','Sure?');return}col.doc(x.id).delete().catch(fail)},k)})}
+find.oninput=only.onchange=draw;
+if(unsub)unsub();unsub=col.onSnapshot(function(sn){list=sn.docs.map(function(d){var v=d.data();return{id:d.id,n:String(v.n),q:+v.q,m:+v.m}});draw()},fail)}
+document.getElementById('dots').onclick=function(){if(!window.claude){window.open('https://claude.ai/artifact/C6fN5HmkgEQvaBBVpGS3GZ','_blank');return}root.hidden=false;inside?menu():login()};
+})();
+</script>
+<script>
+(function(){
+if(!window.IntersectionObserver||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.remove('rv');o.unobserve(e.target)}})});
+[].forEach.call(document.querySelectorAll('.wrap>*:not(.quick)'),function(x){if(x.getBoundingClientRect().top>innerHeight){x.classList.add('rv');o.observe(x)}});
+})();
+</script>
+<script>
+(function(){
+function $(x){return document.getElementById(x)}
+function draw(){
+var e=window.EN,l=e?'en-GB':'bn-BD',now=new Date();
+function f(o){o.timeZone='Asia/Dhaka';return new Intl.DateTimeFormat(l,o).format(now)}
+var h=(now.getUTCHours()+6)%24;
+$('tg').textContent=h<5?(e?'Good night':'শুভ রাত্রি'):h<12?(e?'Good morning':'শুভ সকাল'):h<17?(e?'Good afternoon':'শুভ অপরাহ্ন'):h<20?(e?'Good evening':'শুভ সন্ধ্যা'):(e?'Good night':'শুভ রাত্রি');
+$('tt').textContent=e?'Today':'আজকের দিন';
+$('tm').textContent=f({month:'long'});$('td').textContent=f({day:'numeric'});
+$('tw').textContent=f({weekday:'long'});$('tf').textContent=f({day:'numeric',month:'long',year:'numeric'});
+}
+var o=window.stat;window.stat=function(){if(o)o();draw()};draw();setInterval(draw,60000);
+})();
+</script>
+</body>
+</html>
